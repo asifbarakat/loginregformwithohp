@@ -1,0 +1,12 @@
+# Composer
+/vendor/
+/composer.phar
+
+# Env/config
+.env
+.env.*
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db
